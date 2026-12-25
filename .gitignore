@@ -1,0 +1,33 @@
+# Gradle
+.gradle/
+build/
+**/build/
+
+# Kotlin
+.kotlin/
+
+# Android / local machine config
+local.properties
+*.iml
+.idea/
+.DS_Store
+
+# Keystores / signing
+*.jks
+*.keystore
+
+# Logs
+*.log
+
+# Outputs
+*.apk
+*.aab
+*.ap_
+*.dex
+
+# External native build
+.externalNativeBuild/
+.cxx/
+
+# Captures
+captures/
